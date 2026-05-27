@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1280" viewBox="0 0 800 1280">
+  <!-- Background -->
+  <rect width="800" height="1280" fill="#0a0a0a"/>
+  
+  <!-- Outer frame -->
+  <circle cx="400" cy="640" r="380" fill="none" stroke="#3a2f1f" stroke-width="12"/>
+  <circle cx="400" cy="640" r="360" fill="none" stroke="#d4af37" stroke-width="4"/>
+  
+  <!-- Tracks -->
+  <circle cx="400" cy="640" r="280" fill="none" stroke="#3a2f1f" stroke-width="3"/>
+  <circle cx="400" cy="640" r="220" fill="none" stroke="#3a2f1f" stroke-width="3"/>
+  <circle cx="400" cy="640" r="160" fill="none" stroke="#3a2f1f" stroke-width="3"/>
+  
+  <!-- Static Centre-Piece: Heraldic Lion -->
+  <g transform="translate(400,640)">
+    <!-- Simple heraldic lion shape -->
+    <path d="M0,-80 Q-40,-60 -30,0 Q-50,40 -20,60 Q0,50 20,60 Q50,40 30,0 Q40,-60 0,-80" fill="#d4af37" stroke="#3a2f1f" stroke-width="4"/>
+    <!-- Lion details -->
+    <circle cx="-15" cy="-30" r="6" fill="#3a2f1f"/>
+    <circle cx="15" cy="-30" r="6" fill="#3a2f1f"/>
+    <path d="M-10,-15 Q0,-5 10,-15" fill="none" stroke="#3a2f1f" stroke-width="3"/>
+  </g>
+  
+  <!-- Static dots on tracks -->
+  <circle cx="400" cy="360" r="8" fill="#d4af37"/>
+  <circle cx="680" cy="640" r="8" fill="#c04040"/>
+  <circle cx="400" cy="920" r="8" fill="#3a8a3a"/>
+  
+  <!-- Title plaque area -->
+  <rect x="200" y="1100" width="400" height="60" fill="#1a1a1a" rx="4"/>
+  <text x="400" y="1140" font-family="serif" font-size="28" fill="#d4af37" text-anchor="middle">0 — THE HERALD</text>
+</svg>
